@@ -1,0 +1,5 @@
+# naz5-9c1ac2
+coverage/
+*.tsbuildinfo
+.DS_Store
+*.log
